@@ -11,36 +11,44 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+1.Open autodesk fusion 360 , select new, choose part design and click on the create icon.
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+2.Click on create sketch icon and choose top view.
+<img width="1203" height="1360" alt="image" src="https://github.com/user-attachments/assets/fbbcbb6a-dd40-4bf7-b500-ea0ff9be67d9" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+3.Draw 2 rectangles with the dimensions of 52mm X 11mm at a distance of 18mm parallel to each other.
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
+4.Now , draw a rectangle with the dimensions of 18mm X 11mm in between and lie perpendicular at the ends of the 2 rectangles.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+5.Trim the lines which are not required at the ends of the 2 parallel rectangles using the trim option from the modify menu bar.
+<img width="1536" height="916" alt="image" src="https://github.com/user-attachments/assets/b33e99eb-7267-4c5a-a63a-74223acc1103" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
+6.Click on the finish sketch icon and extrude the structure to 32mm.
+<img width="146" height="103" alt="Screenshot 2026-11-16 205921" src="https://github.com/user-attachments/assets/cf95af37-cfe3-4895-97af-0b9912b53cee" />
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+7.Now select the front width edges of the 2 parallel rectangles and fillet them using the fillet option from the modify menu.
+<img width="1600" height="917" alt="image" src="https://github.com/user-attachments/assets/9187f126-4cb8-4a36-875a-61a35bddc3a6" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
+8.Select the outer surface of any one of the parallel rectangles and draw a circle with a diameter of 16mm , 8mm away from the filletted edges.
 
-7.	Use extrude option to convert 3D model from sketch
+9.Click on the finish sketch icon and extrude the circle through the 3D model (previously extruded structure) with the help of cut operation.
+<img width="1251" height="1600" alt="image" src="https://github.com/user-attachments/assets/264ce091-30f9-4857-b4a2-d8d45d1a6055" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
+10.Now , choose the outer surface of the extruded rectangle which lies perpendicular to the 2 parallel rectangles and click on create sketch icon.
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
+11.Draw a circle of diameter 18mm at the center.
 
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
+12.Click on the finish sketch icon and extrude the circle to 32mm.
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
+13.Save the 3D model and create a drawing file for it.
+
+14.Mention all the linear, radial and diametrical dimensions of that 3D model in the drawing file.
+
+
 
 ## OUTPUT:
+<img width="1917" height="948" alt="Screenshot 2026-11-12 193418" src="https://github.com/user-attachments/assets/657cb5e9-e9d6-4be7-b62d-0775765bd2fa" />
+<img width="1917" height="882" alt="Screenshot 2026-11-12 193339" src="https://github.com/user-attachments/assets/09123d79-a98f-4e5a-b68a-7f5763048274" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
